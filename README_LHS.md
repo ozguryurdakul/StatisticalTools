@@ -11,10 +11,8 @@ Web-based **Latin Hypercube Sampling (LHS)** of correlated random variables for 
 | **Owner** | University of Pardubice, Czech Republic |
 | **Licence** | [MIT License](LICENSE) — © 2026 University of Pardubice |
 | **Funding** | Technology Agency of the Czech Republic (TA CR), SIGMA Programme, M.ERA-NET Cofund — project No. TQ05000005 |
-| **User Guide** | [PDF](docs/LHS_CorrelatedSampler_User_Guide.pdf) · [LaTeX source](docs/LHS_CorrelatedSampler_User_Guide.tex) |
-| **Technical Documentation** | [PDF](docs/LHS_CorrelatedSampler_Technical_Documentation.pdf) · [LaTeX source](docs/LHS_CorrelatedSampler_Technical_Documentation.tex) |
-
-![LHS Correlated Sampler](docs/images/LHS_CorrelatedSampler/07_results_correlation.png)
+| **User Guide** | [LHS_CorrelatedSampler_User_Guide.pdf](LHS_CorrelatedSampler_User_Guide.pdf) |
+| **Technical Documentation** | [LHS_CorrelatedSampler_Technical_Documentation.pdf](LHS_CorrelatedSampler_Technical_Documentation.pdf) |
 
 ## Description
 
@@ -42,21 +40,17 @@ It is intended for engineers, researchers and students who need well-spread, cor
 - **Online:** open the link above, then click **▶ RUN** to run the built-in example.
 - **Offline:** download `LHS_CorrelatedSampler.html` and open it in a web browser.
 
-Step-by-step instructions, inputs, outputs, constraints and a worked example are in the **[User Guide (PDF)](docs/LHS_CorrelatedSampler_User_Guide.pdf)**. Methods, formulas, numerical algorithms and verification are in the **[Technical Documentation (PDF)](docs/LHS_CorrelatedSampler_Technical_Documentation.pdf)**.
+Step-by-step instructions, inputs, outputs, constraints and a worked example are in the **[User Guide (PDF)](LHS_CorrelatedSampler_User_Guide.pdf)**. Methods, formulas, numerical algorithms and verification are in the **[Technical Documentation (PDF)](LHS_CorrelatedSampler_Technical_Documentation.pdf)**.
 
 ## Repository contents
 
 ```
-LHS_CorrelatedSampler.html                     the application (single self-contained file)
-README.md                                      this file
-LICENSE                                        MIT License
-docs/
-  LHS_CorrelatedSampler_User_Guide.pdf / .tex               user guide (help): PDF and LaTeX source
-  LHS_CorrelatedSampler_Technical_Documentation.pdf / .tex  technical documentation: PDF and LaTeX source
-  images/LHS_CorrelatedSampler/                             screenshots used in the documentation
+LHS_CorrelatedSampler.html                          the application (single self-contained file)
+LHS_CorrelatedSampler_User_Guide.pdf                user guide (help)
+LHS_CorrelatedSampler_Technical_Documentation.pdf   technical documentation
+README.md                                           this file
+LICENSE                                             MIT License
 ```
-
-The documentation sources are LaTeX; compile them with XeLaTeX (twice, for the table of contents) from the `docs` folder. On Overleaf, upload `docs/` with its `images` folder and set the compiler to XeLaTeX.
 
 **Related tool in this repository:** [Distribution Fitting GUI](https://ozguryurdakul.github.io/StatisticalTools/distribution_fitting_GUI.html) — fit probability distributions to measured data, e.g. to choose the distributions and the mean/std entered in the sampler.
 

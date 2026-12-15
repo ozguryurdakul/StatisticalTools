@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use these tools, please cite the collection as below. Each tool can also be cited on its own (see references)."
+type: software
+title: "StatisticalTools: Web-based statistical tools for probabilistic and reliability analysis"
+version: "2026.12"
+date-released: "2026-12-15"
+authors:
+  - family-names: "Yurdakul"
+    given-names: "Özgür"
+    affiliation: "Faculty of Transport Engineering, University of Pardubice"
+license: MIT
+repository-code: "https://github.com/ozguryurdakul/StatisticalTools"
+url: "https://github.com/ozguryurdakul/StatisticalTools"
+abstract: >-
+  A collection of web-based statistical tools for probabilistic and
+  reliability analysis. The Distribution Fitting Tool fits ten probability
+  distributions to measured data by maximum likelihood after optional outlier
+  removal, checks the fit with Kolmogorov-Smirnov, Anderson-Darling,
+  chi-squared and Lilliefors tests, and computes inverse probabilities
+  (fractiles). The LHS Correlated Sampler generates Latin Hypercube samples of
+  correlated random variables from the same ten distributions, specified by
+  mean and standard deviation, optionally bounded, with the target Pearson
+  correlation imposed by rank pairing and simulated annealing. Each tool is a
+  single HTML file that runs in a web browser. Developed with funding from the
+  Technology Agency of the Czech Republic (SIGMA Programme, M.ERA-NET Cofund),
+  project No. TQ05000005.
+keywords:
+  - distribution fitting
+  - Latin Hypercube Sampling
+  - correlated random variables
+  - goodness-of-fit
+  - reliability analysis
+  - uncertainty quantification
+references:
+  - type: software
+    title: "Distribution Fitting Tool: A web-based statistical distribution fitting application"
+    version: "3.2"
+    date-released: "2026-12-15"
+    authors:
+      - family-names: "Yurdakul"
+        given-names: "Özgür"
+        affiliation: "Faculty of Transport Engineering, University of Pardubice"
+    license: MIT
+    url: "https://ozguryurdakul.github.io/StatisticalTools/distribution_fitting_GUI.html"
+    repository-code: "https://github.com/ozguryurdakul/StatisticalTools"
+  - type: software
+    title: "LHS_CorrelatedSampler: A web-based Latin Hypercube Sampling tool with correlation control"
+    version: "4.0"
+    date-released: "2026-12-15"
+    authors:
+      - family-names: "Yurdakul"
+        given-names: "Özgür"
+        affiliation: "Faculty of Transport Engineering, University of Pardubice"
+    license: MIT
+    url: "https://ozguryurdakul.github.io/StatisticalTools/LHS_CorrelatedSampler.html"
+    repository-code: "https://github.com/ozguryurdakul/StatisticalTools"

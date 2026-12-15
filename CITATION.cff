@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use LHS Correlated Sampler, please cite it as below."
+type: software
+title: "LHS_CorrelatedSampler: A web-based Latin Hypercube Sampling tool with correlation control"
+version: "4.0"
+date-released: "2026-12-15"
+authors:
+  - family-names: "Yurdakul"
+    given-names: "Özgür"
+    affiliation: "Faculty of Transport Engineering, University of Pardubice"
+license: MIT
+repository-code: "https://github.com/ozguryurdakul/StatisticalTools"
+url: "https://ozguryurdakul.github.io/StatisticalTools/LHS_CorrelatedSampler.html"
+abstract: >-
+  Web-based Latin Hypercube Sampling of correlated random variables for
+  probabilistic and reliability analysis. Ten distributions are specified by
+  mean and standard deviation; samples can be unbounded, truncated, or bounded
+  with the requested mean and standard deviation preserved. The target Pearson
+  correlation is imposed by rank pairing and simulated annealing while every
+  variable remains an exact Latin Hypercube sample, and each variable is checked
+  by Kolmogorov-Smirnov, Anderson-Darling, chi-squared and Lilliefors tests.
+  Developed with funding from the Technology Agency of the Czech Republic
+  (SIGMA Programme, M.ERA-NET Cofund), project No. TQ05000005.
+keywords:
+  - Latin Hypercube Sampling
+  - correlated random variables
+  - simulated annealing
+  - reliability analysis
+  - uncertainty quantification
+  - truncated distributions
+  - goodness-of-fit

@@ -3,7 +3,7 @@
   LHS_CorrelatedSampler v4.0
   MIT License
 
-  Copyright (c) 2026 Özgür Yurdakul
+  Copyright (c) 2026 University of Pardubice
 
   Permission is hereby granted, free of charge, to any person obtaining a copy
   of this software and associated documentation files (the "Software"), to deal
@@ -233,6 +233,22 @@ select option{background:var(--panel2)}
 ::-webkit-scrollbar{width:5px;height:5px}
 ::-webkit-scrollbar-track{background:var(--bg)}
 ::-webkit-scrollbar-thumb{background:var(--border);border-radius:3px}
+
+/* Help link and documentation panel */
+#helpbtn{background:none;border:none;padding:0 0 0 14px;margin:0;font:700 12px var(--mono);color:#ff4d4f;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+#helpbtn:hover,#helpbtn:focus-visible{color:#ff7a7a;outline:none}
+#helppanel{display:none;position:fixed;top:44px;right:14px;width:min(460px,calc(100vw - 28px));z-index:1000;
+  background:var(--panel);border:1px solid var(--border);border-top:3px solid #ff4d4f;border-radius:7px;
+  box-shadow:0 10px 30px rgba(0,0,0,.45);padding:14px 16px;font-size:12px;color:var(--txt2);line-height:1.6}
+#helppanel.open{display:block}
+#helppanel h3{margin:0 0 10px;font:700 13px var(--mono);color:var(--txt);letter-spacing:.3px}
+#helppanel .hdoc{border:1px solid var(--border);background:var(--panel2);border-radius:5px;padding:9px 11px;margin-bottom:9px}
+#helppanel .hdoc b{color:var(--txt)}
+#helppanel .hdoc a.open{color:var(--accent);font-weight:600}
+#helppanel .cite{font-size:11px;font-style:italic;margin-top:5px;color:var(--txt2)}
+#helppanel .cite a{color:var(--accent);word-break:break-all;font-style:normal}
+#helpclose{position:absolute;top:8px;right:10px;background:none;border:none;color:var(--txt3);font-size:18px;line-height:1;cursor:pointer}
+#helpclose:hover{color:var(--txt)}
 </style>
 </head>
 <body>
@@ -241,6 +257,25 @@ select option{background:var(--panel2)}
   <h1>LHS Correlated Sampler</h1>
   <span>LHS_CorrelatedSampler v4.0 · TA CR – SIGMA</span>
   <span style="margin-left:auto;font-size:11px;color:var(--txt2);font-family:var(--mono)">Özgür Yurdakul  |  Faculty of Transport Engineering, University of Pardubice · <a href="https://opensource.org/license/mit" target="_blank" rel="noopener" style="color:inherit">MIT License</a></span>
+  <button id="helpbtn" type="button" aria-haspopup="dialog" aria-expanded="false" aria-controls="helppanel">Help</button>
+</div>
+
+<div id="helppanel" role="dialog" aria-label="Help and documentation">
+  <button id="helpclose" type="button" aria-label="Close">&times;</button>
+  <h3>Help &amp; documentation</h3>
+  <div class="hdoc">
+    <b>User Guide</b> — purpose, inputs, outputs, constraints and a worked example.
+    <a class="open" href="https://github.com/ozguryurdakul/StatisticalTools/blob/main/docs/LHS_CorrelatedSampler_User_Guide.pdf" target="_blank" rel="noopener">Open PDF</a>
+    <div class="cite">Yurdakul, Özgür (2026). LHS_CorrelatedSampler v4.0 — User Guide. Faculty of Transport Engineering, University of Pardubice.
+      <a href="https://github.com/ozguryurdakul/StatisticalTools/blob/main/docs/LHS_CorrelatedSampler_User_Guide.pdf" target="_blank" rel="noopener">https://github.com/ozguryurdakul/StatisticalTools/blob/main/docs/LHS_CorrelatedSampler_User_Guide.pdf</a></div>
+  </div>
+  <div class="hdoc">
+    <b>Technical Documentation</b> — methods, formulas, numerical algorithms and verification.
+    <a class="open" href="https://github.com/ozguryurdakul/StatisticalTools/blob/main/docs/LHS_CorrelatedSampler_Technical_Documentation.pdf" target="_blank" rel="noopener">Open PDF</a>
+    <div class="cite">Yurdakul, Özgür (2026). LHS_CorrelatedSampler v4.0 — Technical Documentation. Faculty of Transport Engineering, University of Pardubice.
+      <a href="https://github.com/ozguryurdakul/StatisticalTools/blob/main/docs/LHS_CorrelatedSampler_Technical_Documentation.pdf" target="_blank" rel="noopener">https://github.com/ozguryurdakul/StatisticalTools/blob/main/docs/LHS_CorrelatedSampler_Technical_Documentation.pdf</a></div>
+  </div>
+  <div style="font-size:11px;color:var(--txt3)">To cite the software itself, see <b>Citation</b> at the bottom of the left panel.</div>
 </div>
 
 <div id="layout">
@@ -332,13 +367,14 @@ select option{background:var(--panel2)}
     <div class="sec-title" style="margin-top:14px">Acknowledgement</div>
     <div style="background:#1a2a4a;border:1px solid #3a5080;border-radius:5px;padding:7px 10px;margin-bottom:8px;font-size:11px;color:#a8c0e8;display:flex;align-items:center;gap:9px;">
       <span style="font-size:18px;flex-shrink:0">🇨🇿</span>
-      <span><strong style="color:#d0e4ff">TA CR – SIGMA / M.ERA-NET Cofund</strong><br style="margin-bottom:2px">Technology Agency of the Czech Republic</span>
+      <span><strong style="color:#d0e4ff">TA CR – SIGMA / M.ERA-NET Cofund</strong><br style="margin-bottom:2px">Technology Agency of the Czech Republic · Project No. TQ05000005</span>
     </div>
     <div style="font-size:11px;color:var(--txt2);line-height:1.65;margin-bottom:10px;">
       This tool was developed within the framework of a project co-financed from the state budget by the
       <strong style="color:var(--txt)">Technology Agency of the Czech Republic</strong> under the
       <strong style="color:var(--txt)">SIGMA Programme</strong> within the
-      <strong style="color:var(--txt)">M.ERA-NET Cofund</strong>.
+      <strong style="color:var(--txt)">M.ERA-NET Cofund</strong>,
+      project No. <strong style="color:var(--txt)">TQ05000005</strong>.
     </div>
     <div class="sec-title" style="margin-top:4px">Citation</div>
     <div style="font-size:11px;color:var(--txt2);line-height:1.65;font-style:italic;margin-bottom:4px;">
@@ -348,7 +384,7 @@ select option{background:var(--panel2)}
          style="color:var(--accent);word-break:break-all;font-style:normal;font-weight:600;" target="_blank">
          https://ozguryurdakul.github.io/StatisticalTools/LHS_CorrelatedSampler.html</a>
     </div>
-    <div style="font-size:10px;color:var(--txt3);margin-top:2px;">Released under the <a href="https://opensource.org/license/mit" target="_blank" rel="noopener" style="color:var(--txt3)">MIT License</a> · © 2026 Özgür Yurdakul</div>
+    <div style="font-size:10px;color:var(--txt3);margin-top:2px;">Released under the <a href="https://opensource.org/license/mit" target="_blank" rel="noopener" style="color:var(--txt3)">MIT License</a> · © 2026 University of Pardubice</div>
   </div>
 
   <div style="padding:6px 14px;font-size:10px;color:var(--txt3);border-top:1px solid var(--border);text-align:center;flex-shrink:0;margin-top:auto">
@@ -1869,6 +1905,16 @@ document.getElementById('btn-rem').addEventListener('click', ()=>{
   delVar(vars.length-1);
 });
 document.getElementById('btn-run').addEventListener('click', run);
+// Help panel: opens from the header, closes with ×, Esc or a click outside
+(()=>{
+  const btn=document.getElementById('helpbtn'),pan=document.getElementById('helppanel');
+  const set=o=>{pan.classList.toggle('open',o);btn.setAttribute('aria-expanded',String(o))};
+  btn.addEventListener('click',e=>{e.stopPropagation();set(!pan.classList.contains('open'))});
+  document.getElementById('helpclose').addEventListener('click',()=>{set(false);btn.focus()});
+  document.addEventListener('click',e=>{if(pan.classList.contains('open')&&!pan.contains(e.target))set(false)});
+  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&pan.classList.contains('open')){set(false);btn.focus()}});
+})();
+
 document.getElementById('btn-sym').addEventListener('click', symCorr);
 document.getElementById('btn-eye').addEventListener('click', eyeCorr);
 document.getElementById('btn-png').addEventListener('click', savePNG);

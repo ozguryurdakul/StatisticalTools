@@ -12,12 +12,21 @@ Web-based statistical tools for **probabilistic and reliability analysis**, deve
 
 ## Tools
 
-| Tool | Version | Open | User Guide | Technical Documentation | Verification Report |
-|---|---|---|---|---|---|
-| **Distribution Fitting Tool** | 3.2 | [▶ Open](https://ozguryurdakul.github.io/StatisticalTools/distribution_fitting_GUI.html) | [PDF](distribution_fitting_GUI_User_Guide.pdf) | [PDF](distribution_fitting_GUI_Technical_Documentation.pdf) | [PDF](distribution_fitting_GUI_Verification_Report.pdf) |
-| **LHS Correlated Sampler** | 4.0 | [▶ Open](https://ozguryurdakul.github.io/StatisticalTools/LHS_CorrelatedSampler.html) | [PDF](LHS_CorrelatedSampler_User_Guide.pdf) | [PDF](LHS_CorrelatedSampler_Technical_Documentation.pdf) | [PDF](LHS_CorrelatedSampler_Verification_Report.pdf) |
+| Tool | Version | Open | Video guide | User Guide | Technical Documentation | Verification Report |
+|---|---|---|---|---|---|---|
+| **Distribution Fitting Tool** | 3.2 | [▶ Open](https://ozguryurdakul.github.io/StatisticalTools/distribution_fitting_GUI.html) | [🎬 Watch (3:43)](https://ozguryurdakul.github.io/StatisticalTools/distribution_fitting_GUI_VideoGuide.mp4) | [PDF](distribution_fitting_GUI_User_Guide.pdf) | [PDF](distribution_fitting_GUI_Technical_Documentation.pdf) | [PDF](distribution_fitting_GUI_Verification_Report.pdf) |
+| **LHS Correlated Sampler** | 4.0 | [▶ Open](https://ozguryurdakul.github.io/StatisticalTools/LHS_CorrelatedSampler.html) | [🎬 Watch (3:38)](https://ozguryurdakul.github.io/StatisticalTools/LHS_CorrelatedSampler_VideoGuide.mp4) | [PDF](LHS_CorrelatedSampler_User_Guide.pdf) | [PDF](LHS_CorrelatedSampler_Technical_Documentation.pdf) | [PDF](LHS_CorrelatedSampler_Verification_Report.pdf) |
 
 The two tools work together: fit distributions to measured data with the **Distribution Fitting Tool**, then generate correlated input samples from them with the **LHS Correlated Sampler**.
+
+## Video guides
+
+Short screen recordings (about 3½ minutes each, 1080p) show how to use each tool:
+
+- **Distribution Fitting Tool** — [watch online](https://ozguryurdakul.github.io/StatisticalTools/distribution_fitting_GUI_VideoGuide.mp4) (3:43) · [file in the repository](distribution_fitting_GUI_VideoGuide.mp4)
+- **LHS Correlated Sampler** — [watch online](https://ozguryurdakul.github.io/StatisticalTools/LHS_CorrelatedSampler_VideoGuide.mp4) (3:38) · [file in the repository](LHS_CorrelatedSampler_VideoGuide.mp4)
+
+*Watch online* plays the video in the browser; the repository file can be downloaded with the download button on its page.
 
 ### Distribution Fitting Tool
 
@@ -47,6 +56,7 @@ Both tools have the same ten distributions — Normal, LogNormal, Weibull, Gamma
 - **Online:** open a tool with the links above.
 - **Offline:** download the tool's `.html` file and open it in a web browser. All calculations work offline; the charts load the Chart.js library from the internet.
 - **Example data:** `distribution_fitting_example.txt` contains the data of the worked example in the Distribution Fitting User Guide.
+- **Video guides:** for a quick start, watch the video guide of each tool (see above).
 
 Each User Guide describes the purpose, inputs, outputs, constraints and a worked example; each Technical Documentation the methods, formulas and numerical algorithms; each Verification Report the benchmarks, reference solutions, tolerances and results.
 
@@ -58,10 +68,12 @@ distribution_fitting_example.txt                       example data (worked exam
 distribution_fitting_GUI_User_Guide.pdf
 distribution_fitting_GUI_Technical_Documentation.pdf
 distribution_fitting_GUI_Verification_Report.pdf
+distribution_fitting_GUI_VideoGuide.mp4                video guide (3:43)
 LHS_CorrelatedSampler.html                             LHS Correlated Sampler (single self-contained file)
 LHS_CorrelatedSampler_User_Guide.pdf
 LHS_CorrelatedSampler_Technical_Documentation.pdf
 LHS_CorrelatedSampler_Verification_Report.pdf
+LHS_CorrelatedSampler_VideoGuide.mp4                   video guide (3:38)
 CITATION.cff                                           citation metadata ("Cite this repository")
 README.md                                              this file
 LICENSE                                                MIT License
